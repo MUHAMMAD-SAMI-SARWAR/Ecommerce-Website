@@ -1,16 +1,46 @@
-# React + Vite
+# ShopEase — Ecommerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive fashion ecommerce website built with React, Vite and Tailwind CSS. Browse products, explore collections and manage a shopping cart with live quantity and total updates.
 
-Currently, two official plugins are available:
+**Live demo:** https://ecommerce-website-nine-jade-33.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Product listing fetched from the Fake Store API, with a loading state
+- Collections for Men, Women, Sport and Perfume
+- Shopping cart built with React Context: add items, increase/decrease quantity, remove items and see the total price
+- Multi-page routing with React Router (Home, Products, Collections, About Us, Cart, 404 page)
+- Responsive layout for mobile, tablet and desktop, including a mobile-friendly cart view
+- Cart badge in the navbar showing the number of items
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- Tailwind CSS
+- React Router DOM
+- Fake Store API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+
+```bash
+git clone https://github.com/MUHAMMAD-SAMI-SARWAR/Ecommerce-Website.git
+cd Ecommerce-Website
+npm install
+npm run dev
+```
+
+## What I Learned
+
+- Building reusable components and organising a React project
+- Managing global cart state with React Context
+- Fetching and rendering data from a REST API
+- Client-side routing with React Router
+- Responsive design with Tailwind CSS
+
+## Author
+
+**Muhammad Sami Sarwar** — Frontend Developer (React, JavaScript, Tailwind CSS)
+
+- GitHub: https://github.com/MUHAMMAD-SAMI-SARWAR
+- LinkedIn: https://www.linkedin.com/in/sami-sarwar-185792336
